@@ -3,9 +3,11 @@ JS関数はimplicit引数を２個受ける：
 ・this（つまり、関数が呼び出されたcontext）
 
 事例：
-```var zeroParams = function() {
+```
+var zeroParams = function() {
   return this;
-}```
+}
+```
 
 関数名からわかるようにzeroParamsは引数を受けない。それでも、引数を渡せる。
 
