@@ -15,6 +15,12 @@ var zeroParams = function() {
 zeroParams(1)
 ```
 
-というふうにzeroParams関数を呼び出せば、argumentsは[1]になる。zeroParams(1,2,3)と呼び出せば、argumentsは[1,2,3]となる。
+というふうにzeroParams関数を呼び出せば、argumentsは[1]になる。
 
-thisは
+```
+zeroParams(1,2,3)
+```
+
+と呼び出せば、argumentsは[1,2,3]となる。
+
+thisは関数が呼び出された環境（context）を指す。JSでは、関数が様々な環境で呼ぶことができる。例えば、
