@@ -4,7 +4,9 @@ JS関数はimplicit引数を２個受ける：
 
 事例：
 ```var zeroParams = function() {
+
   return this;
+
 }```
 
 関数名からわかるようにzeroParamsは引数を受けない。それでも、引数を渡せる。
