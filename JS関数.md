@@ -9,6 +9,8 @@ JS関数はimplicit引数を２個受ける：
 
 関数名からわかるようにzeroParamsは引数を受けない。それでも、引数を渡せる。
 
-```zeroParams(1)```というふうにzeroParams関数を呼び出せば、argumentsは[1]になる。zeroParams(1,2,3)と呼び出せば、argumentsは[1,2,3]となる。
+```zeroParams(1)```
+
+というふうにzeroParams関数を呼び出せば、argumentsは[1]になる。zeroParams(1,2,3)と呼び出せば、argumentsは[1,2,3]となる。
 
 thisは
