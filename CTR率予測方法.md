@@ -17,6 +17,12 @@
 
 ![](http://s14.postimg.org/9z2jpw3ap/Linear4.png)
 
+![](http://s8.postimg.org/6rq9mm0cl/Polynomial1.png)
+
+![](http://s23.postimg.org/gmesdeku3/Polynomial2.png)
+
+![](http://s14.postimg.org/56blcxlht/Polynomial3.png)
+
 ##### 利点
 
 実装が簡単で速い
