@@ -17,11 +17,6 @@
 
 ![](http://s14.postimg.org/9z2jpw3ap/Linear4.png)
 
-![](http://s8.postimg.org/6rq9mm0cl/Polynomial1.png)
-
-![](http://s23.postimg.org/gmesdeku3/Polynomial2.png)
-
-![](http://s14.postimg.org/56blcxlht/Polynomial3.png)
 
 ##### 利点
 
@@ -32,6 +27,12 @@
 特徴が多ければ（３つ以上）モデルが簡単すぎて正確な予測を出せない。さらに、特徴の値が無限になるので心配点が２つ：① 確率論の面では計算が難しくなって（0 < P < 1)、② 特徴の値が無限になりつつ、CTR率も無限になる。上記の例ではユーザが藤田社長であれば予測CTR率が非現実的に高くなってしまう。
 
 ## 多項式回帰
+
+![](http://s8.postimg.org/6rq9mm0cl/Polynomial1.png)
+
+![](http://s23.postimg.org/gmesdeku3/Polynomial2.png)
+
+![](http://s14.postimg.org/56blcxlht/Polynomial3.png)
 
 利点：実装はそんなに複雑ではない（機械学習ゼミでも一から実装した）
 欠点：事前にnを選ばないといけないので人間バイアスを招く。
