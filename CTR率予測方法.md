@@ -9,7 +9,7 @@
 ## 線形回帰
 問題宣言：過去のデータに基づいて、これから来る広告スポットのCTR率を計算する公式を作りたい
 
-![](http://s17.postimg.org/wu4p5xl0f/Linear1.jpg)
+![](http://s30.postimg.org/vg5j29z35/Linear1.jpg)
 
 ##### 利点
 
