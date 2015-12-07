@@ -11,6 +11,12 @@
 
 ![](http://s30.postimg.org/vg5j29z35/Linear1.jpg)
 
+![](http://s23.postimg.org/yi0tf6mxn/Linear2.png)
+
+![](http://s21.postimg.org/6qerkwy47/Linear3.png)
+
+![](http://s14.postimg.org/9z2jpw3ap/Linear4.png)
+
 ##### 利点
 
 実装が簡単で速い
