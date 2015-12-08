@@ -12,13 +12,13 @@
 
 ## アメリカの大手IT会社が採用している方法
 
-### Google
+#### Google
 
-### Amazon
+#### Amazon
 
-### Facebook
+#### Facebook
 
-### Netflix
+#### Netflix
 
 ## その他の方法
 
