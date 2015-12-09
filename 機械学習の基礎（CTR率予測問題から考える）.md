@@ -62,7 +62,7 @@
 
 一番正しい方法としては、
 
-http://i.imgur.com/I3rMXjr.png
+![](http://i.imgur.com/I3rMXjr.png)
 
 を最小化したい。これが機械学習の中央問題の一つ。
 
