@@ -54,11 +54,17 @@ CTR率が３５％くらいと予測できる。
 
 ![](http://i.imgur.com/w1F84YU.png)
 
-これを解決するには偏微分して0に設定することは十分。適当な\alphaと\betaを見つけよう：
+これを解決するには偏微分して0に設定することは十分。適当なαとβを見つけよう：
 
 ![](http://i.imgur.com/6KOz1PK.png)
 
+この方式を解決することは簡単だけど、ちょっと大変。興味がある方は是非Harvardへ：http://isites.harvard.edu/fs/docs/icb.topic515975.files/OLSDerivation.pdf。
 
+最後の結果は以下の通り。SparkのMLLibとかでは自動的に計算されるから気にしなくてもいいかと思う：
+
+![](http://i.imgur.com/TeruGTC.png)
+
+![](http://i.imgur.com/mT2U3ZZ.png)
 
 ## 多項式回帰
 
