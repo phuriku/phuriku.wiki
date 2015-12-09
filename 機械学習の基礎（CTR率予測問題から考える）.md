@@ -116,6 +116,9 @@ VarianceはCTR予測関数の変動（即ち、CTR予測関数の不自然さ）
 
 以下の既存データがあるとしよう：
 
+|age--|10|15|
+|click|-0|-0|
+
 グラフを描ける：
 
 ![](http://i.imgur.com/QsWTcpH.png)
