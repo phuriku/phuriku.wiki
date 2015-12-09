@@ -116,9 +116,10 @@ VarianceはCTR予測関数の変動（即ち、CTR予測関数の不自然さ）
 
 以下の既存データがあるとしよう：
 
-agelk|10|15
------|--|--
-click|-0|-0
+| First Header  | Second Header |
+| ------------- | ------------- |
+| Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  |
 
 グラフを描ける：
 
