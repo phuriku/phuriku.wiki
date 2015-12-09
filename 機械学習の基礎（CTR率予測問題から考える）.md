@@ -80,7 +80,7 @@ VarianceはCTR予測関数の変動（即ち、CTR予測関数の不自然さ）
 
 機械学習の目的はbiasとvarianceの組み合わせを最小化すること。厳密に言うと、
 
-![](http://i.imgur.com/q9OTomw.png)
+![](http://i.imgur.com/7RRyWgR.png)
 
 を最小化したい。
 
