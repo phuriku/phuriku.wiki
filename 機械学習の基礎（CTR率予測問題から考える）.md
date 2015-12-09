@@ -74,13 +74,13 @@ Biasの定義は以下の通り。BiasはCTR予測と既存データの相違を
 
 ![](http://i.imgur.com/icGkSID.png)
 
-Varianceの定義は以下の通り。CTR予測関数の変動（つまり、CTR予測関数はどこまで不自然なのか）を計算している。
+Varianceの定義は以下の通り。CTR予測関数の変動（即ち、CTR予測関数の不自然さ）を計算している。
 
 ![](http://i.imgur.com/N2VFsf5.png)
 
 機械学習の目的はbiasとvarianceの組み合わせを最小化すること。厳密に言うと、
 
-![](http://i.imgur.com/N2VFsf5.png)
+![](http://i.imgur.com/bGe6WkA.png)
 
 を最小化したい。
 
