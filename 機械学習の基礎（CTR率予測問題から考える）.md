@@ -48,9 +48,17 @@ CTR率が３５％くらいと予測できる。
 
 #### 数学的説明
 
-y = ax + b 
+![](http://i.imgur.com/hhKYUSf.png)
 
-の形式がある関数を出したい。問題なのはaとbを計算すること。
+の形式がある関数を出したいのでaとbを計算したい。最初は最小化したい誤差関数を選ぶ必要がある。基準になっているのは残差平方和（SSE - sum of squared errorsと略する）：
+
+![](http://i.imgur.com/w1F84YU.png)
+
+これを解決するには偏微分して0に設定することは十分。適当な\alphaと\betaを見つけよう：
+
+![](http://i.imgur.com/6KOz1PK.png)
+
+
 
 ## 多項式回帰
 
