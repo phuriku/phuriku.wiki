@@ -157,7 +157,7 @@ VarianceはCTR予測関数の変動（即ち、CTR予測関数の不自然さ）
 
 機械学習と確率論で線形回帰と多項式回帰よりも一般的に使われるモデルがある。それはロジスティック関数に基づいたモデル：
 
-![](http://i.imgur.com/lgLreQH.png)
+![](http://i.imgur.com/LQ08SRp.png)
 
 この関数はなぜいいかというかグラフを見てみよう。
 
@@ -167,6 +167,6 @@ VarianceはCTR予測関数の変動（即ち、CTR予測関数の不自然さ）
 
 上記の公式の一般的な形式は：
 
-![](http://i.imgur.com/KMYfcV0.png)
+![](http://i.imgur.com/JVvDCQQ.png)
 
 既存データからaとbを見つけ出す必要がある。
