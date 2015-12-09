@@ -22,21 +22,21 @@ CTR予測関数を計算するには一番簡単な方法は回帰アルゴリ�
 
 以下の既存データがあるとしよう。この場合は、特徴は一つだけ：ユーザの年収。
 
-![](http://s30.postimg.org/vg5j29z35/Linear1.jpg)
+![](http://i.imgur.com/XIYV3PD.png)
 
 線形回帰では、CTR予測(x)を計算したいが、主な仮定としてCTR予測(x)が線形関数を予測する。
 
 線形関数は綺麗、自然、スムーズ。そのために簡単なデータにぴったり合う場合がたくさんある。線形回帰テクニックを使って、既存データとの違いを最小化する線形関数を選ぶ。この関数はCTR予測になる。
 
-![](http://s23.postimg.org/yi0tf6mxn/Linear2.png)
+![](http://i.imgur.com/yMnKwGX.png)
 
-この関数は何の役に立つかというと、将来のデータのCTR率を計算できる。7.2百万年収のユーザのCTR率を予測してみよう：
+この関数は何の役に立つかというと、将来のデータのCTR率を計算できる。7百万年収のユーザのCTR率を予測してみよう：
 
-![](http://s21.postimg.org/6qerkwy47/Linear3.png)
+![](http://i.imgur.com/dhJQxqy.png)
 
-CTR率が３５％くらいと予測できる。
+CTR率が0.63と予測できることが分かった。
 
-![](http://s14.postimg.org/9z2jpw3ap/Linear4.png)
+![](http://i.imgur.com/OpUZII2.png)
 
 ##### 線形回帰の利点
 
