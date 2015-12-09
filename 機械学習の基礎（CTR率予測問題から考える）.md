@@ -7,11 +7,11 @@
 ##### モデル
 ユーザ・メディア・広告特徴を考えてCTRができるだけ高い広告を選ぶために、特徴を引数にするCTR率を計算する関数が欲しい。つまり、 
 
-![](http://i.imgur.com/LrU0kq9.png)
+![](http://i.imgur.com/P0T5oS2.png)
 
 が特徴の配列であれば、 
 
-![](http://i.imgur.com/IzmStoA.png)
+![](http://i.imgur.com/mzIRjdL.png)
 
 というCTR予測関数を出したい。この関数をできるだけスムーズ・自然・現実に近いようにしたい。
 
