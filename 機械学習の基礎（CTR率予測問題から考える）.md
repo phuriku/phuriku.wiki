@@ -48,19 +48,21 @@ CTR率が３５％くらいと予測できる。
 
 #### 数学的説明
 
+もう少し詳細を調べてみよう。
+
 ![](http://i.imgur.com/hhKYUSf.png)
 
-の形式がある関数を出したいのでaとbを計算したい。最初は最小化したい誤差関数を選ぶ必要がある。基準になっているのは残差平方和（SSE - sum of squared errorsと略する）：
+の形式の関数を出したいのでαとβを計算したい。最初は最小化したい誤差関数を選ぶ必要がある。この場合は、基準の誤差関数は残差平方和（SSE - sum of squared errorsと略する）：
 
 ![](http://i.imgur.com/w1F84YU.png)
 
-これを解決するには偏微分して0に設定することは十分。適当なαとβを見つけよう：
+これを最小化するには偏微分して0に設定するだけで十分。目的はこの公式を解決するαとβを見つけること。
 
 ![](http://i.imgur.com/6KOz1PK.png)
 
-この方式を解決することは簡単だけど、ちょっと大変。興味がある方は是非Harvardへ：http://isites.harvard.edu/fs/docs/icb.topic515975.files/OLSDerivation.pdf。
+この方式を解決することは簡単だけど、ちょっと大変。興味がある方は是非Harvard先生へ：http://isites.harvard.edu/fs/docs/icb.topic515975.files/OLSDerivation.pdf。
 
-最後の結果は以下の通り。SparkのMLLibとかでは自動的に計算されるから気にしなくてもいいかと思う：
+最後の結果は以下の通り。SparkのMLLibとかでは自動的に計算されるから気にしなくてもいい。
 
 ![](http://i.imgur.com/TeruGTC.png)
 
