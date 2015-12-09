@@ -96,11 +96,11 @@ BiasはCTR予測と既存データの相違を計算する：
 
 VarianceはCTR予測関数の変動（即ち、CTR予測関数の不自然さ）を計算する：
 
-![](http://i.imgur.com/q9OTomw.png)
+![](http://i.imgur.com/lPuQW9k.png)
 
 機械学習の目的はbiasとvarianceの組み合わせを最小化すること。厳密に言うと、
 
-![](http://i.imgur.com/7RRyWgR.png)
+![](http://i.imgur.com/eLW2XFP.png)
 
 を最小化するCTR予測関数を探し出したい。
 
