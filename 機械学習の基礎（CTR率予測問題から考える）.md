@@ -74,15 +74,15 @@ CTR率が0.63と予測できることが分かった。
 
 以下の既存データがあるとしよう。このシナリオでも特徴が年齢という一個だけ。年齢からCTRを予測しよう。
 
-![](http://s8.postimg.org/6rq9mm0cl/Polynomial1.png)
+![](http://i.imgur.com/rfpzOAf.png)
 
 線形回帰で解決してみよう：
 
-![](http://s23.postimg.org/gmesdeku3/Polynomial2.png)
+![](http://i.imgur.com/Vz3qgFj.png)
 
 線形回帰はデータに合わないように見える。放物線の方が自然でしょう：
 
-![](http://s14.postimg.org/56blcxlht/Polynomial3.png)
+![](http://i.imgur.com/6Wh4heS.png)
 
 ##### 多項式回帰の利点
 実装はそんなに複雑ではない（機械学習ゼミでも一から実装した）。多くの場合、線形回帰よりは現実に近い。
