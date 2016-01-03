@@ -87,8 +87,8 @@ println("Test Error = " + testErr)
 println("Learned classification tree model:\n" + model.toDebugString)
 
 // モデルを保存してロードする。
-model.save(sc, "myModelPath")
-val sameModel = DecisionTreeModel.load(sc, "myModelPath")
+model.save(sc, "AdsDecisionTree")
+val sameModel = DecisionTreeModel.load(sc, "AdsDecisionTree")
 ```
 
 ## バギング
@@ -143,6 +143,6 @@ val maxBins = 18
 
 <b>val model = RandomForest.trainClassifier(trainingData, numClasses, categoricalFeaturesInfo, numTrees, featureSubsetStrategy, impurity, maxDepth, maxBins)</b>
 
-model.save(sc, "myModelPath")
-val sameModel = RandomForestModel.load(sc, "myModelPath")
+model.save(sc, "AdsRandomForest")
+val sameModel = RandomForestModel.load(sc, "AdsRandomForest")
 </pre>
