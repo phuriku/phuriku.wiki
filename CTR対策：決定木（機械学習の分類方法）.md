@@ -146,3 +146,5 @@ val maxBins = 18
 model.save(sc, "AdsRandomForest")
 val sameModel = RandomForestModel.load(sc, "AdsRandomForest")
 </pre>
+
+ボールド体フォントは決定木の実装との違いを指す。
