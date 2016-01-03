@@ -96,7 +96,7 @@ val (trainingData, testData) = (splits(0), splits(1))
 // ランダム森モデルを学習する。
 val numClasses = 2
 val categoricalFeaturesInfo = Map[Int, Int]()
-<b>val numTrees = 3</b> // 木を何本か使うか選ぶ
+<b>val numTrees = 3</b> // 木を何本作るか選ぶ
 <b>val featureSubsetStrategy = "auto"</b> // 特徴のランダム部分集合を選ぶ権利をアルゴリズムにあげよう
 val impurity = "gini"
 val maxDepth = 4
