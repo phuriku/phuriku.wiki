@@ -68,11 +68,11 @@ val splits = data.randomSplit(Array(0.7, 0.3))
 val (trainingData, testData) = (splits(0), splits(1))
 
 // 決定木モデルを学習する。
-val numClasses = 15 // クラス数（この場合、広告数）
+val numClasses = 10 // クラス数（この場合、選べる広告数ってこと）
 val categoricalFeaturesInfo = Map[Int, Int]()　// 空であることはそれぞれの特徴が継続的であることを指す。
 val impurity = "entropy" // 情報量を測る関数をentropyにする
-val maxDepth = 5 // ノード数上限
-val maxBins = 32 // 葉上限
+val maxDepth = 2 // ノード数上限
+val maxBins = 6 // 葉上限
 
 val model = DecisionTree.trainClassifier(trainingData, numClasses, categoricalFeaturesInfo,
   impurity, maxDepth, maxBins)
@@ -133,13 +133,13 @@ val splits = data.randomSplit(Array(0.7, 0.3))
 val (trainingData, testData) = (splits(0), splits(1))
 
 // ランダム森モデルを学習する。
-val numClasses = 2
+val numClasses = 10
 val categoricalFeaturesInfo = Map[Int, Int]()
-<b>val numTrees = 3</b> // 木を何本作るか選ぶ
-<b>val featureSubsetStrategy = "auto"</b> // 特徴のランダム部分集合をアルゴリズムに選ばせる
+<b>val numTrees = 5</b> // 木を何本作るか選ぶ
+<b>val featureSubsetStrategy = "auto"</b> // 特徴のランダム部分集合をアルゴリズム自体に選ばせる
 val impurity = "entropy"
-val maxDepth = 4
-val maxBins = 32
+val maxDepth = 3
+val maxBins = 18
 
 <b>val model = RandomForest.trainClassifier(trainingData, numClasses, categoricalFeaturesInfo, numTrees, featureSubsetStrategy, impurity, maxDepth, maxBins)</b>
 
