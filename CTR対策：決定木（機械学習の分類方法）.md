@@ -43,6 +43,10 @@
 
 ![](http://i.imgur.com/QjRWdaa.png)
 
+entropy関数に加えて情報量を測る関数としてGini不純性関数もある：
+
+![](http://i.imgur.com/EIAKYf9.png)
+
 ### Sparkによる実装
 
 ```
