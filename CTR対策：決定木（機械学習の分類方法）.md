@@ -82,6 +82,8 @@ val sameModel = DecisionTreeModel.load(sc, "myModelPath")
 
 k本の木はどう使うか前の例を使って見てみよう。
 
+![](http://i.imgur.com/LxOMkPT.png)
+
 ## ランダム森
 
 ### Sparkによる実装
