@@ -6,7 +6,12 @@
 
 ## 類似度関数
 
-vector間の類似度を
+紹介で触れた通りユーザ間（あるいは項目間）の類似度を計算したいので、一般的なベクトル間の類似度を計算する関数が望ましい。これをするにはcosine類似度関数がぴったり：
+
+```
+cosine類似度関数 = def cosine_similarity(v, w):
+return dot(v, w) / math.sqrt(dot(v, v) * dot(w, w))
+```
 
 ## ユーザ基準フィルタリング
 
