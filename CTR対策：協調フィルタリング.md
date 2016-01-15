@@ -9,7 +9,9 @@
 紹介で触れた通りユーザ間（あるいは項目間）の類似度を計算したいので、一般的なベクトル間の類似度を計算する関数が望ましい。ひとまず、内積を検討してみよう：
 
 ```
-def 内積(v,w) = (0.0 /: (for ((a, b) <- as.elements zip bs.elements) yield a * b)) (_ + _)
+def 内積(v: List[Double], w: List[Double]) = {
+  (0.0 /: (for ((a, b) <- as.elements zip bs.elements) yield a * b)) (_ + _)
+}
 ```
 
 
